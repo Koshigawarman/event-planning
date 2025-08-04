@@ -1,0 +1,44 @@
+# IDE folders
+.metadata/
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Build and output folders
+build/
+target/
+out/
+*.class
+
+# Tomcat server config
+Servers/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Ignore generated files
+*.war
+*.ear
+
+# IntelliJ-specific
+*.swp
+*.swo
+*.bak
+
+# Node/npm (in case used for frontend)
+node_modules/
+
+# Env/config files (only if used)
+.env
+*.db
